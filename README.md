@@ -23,7 +23,6 @@
 | Fortinet Certified Associate in Cybersecurity | Fortinet | Active (Feb 2024) |
 | Certified in Cybersecurity (CC) | ISC2 | Active (June 2023) |
 | MSc Computer Science | University of Colorado Boulder | In Progress |
-| Security+ | CompTIA | In Progress |
 | Cyber Security Analyst | WithYouWithMe (CAF Partnership) | Completed (Sept 2023) |
 | Open-Source Intelligence | WithYouWithMe (CAF Partnership) | Completed (Sept 2023) |
 
